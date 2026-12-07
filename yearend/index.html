@@ -417,6 +417,13 @@ a{color:inherit}
 .ch-go{margin-top:20px;font-size:.9rem;font-weight:600;color:var(--rose)}
 #stories + #format{border-top:1px solid var(--line)}
 @media (max-width:920px){.channels{grid-template-columns:1fr;gap:12px}.channel{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"icon name go" "icon handle go" "icon desc go";column-gap:16px;align-items:center;padding:20px}.ch-icon{grid-area:icon;margin:0}.ch-name{grid-area:name;font-size:1.3rem}.ch-handle{grid-area:handle}.ch-desc{grid-area:desc;margin-top:6px;font-size:.95rem}.ch-go{grid-area:go;margin:0;font-size:0}.ch-go span{font-size:1.2rem}}
+.lineup-session{font-size:.82rem;color:var(--lilac);font-weight:600;margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.lineup-session span{font-size:.72rem;font-weight:700;letter-spacing:.04em;padding:2px 8px;border-radius:999px;border:1px solid rgba(216,204,227,.45)}
+.lineup-group + .lineup-group{margin-top:18px}
+@media (min-width:921px){
+  .hero-grid > .hero-lineup .lineup-group + .lineup-group{margin-top:26px;padding-top:22px;border-top:1px solid rgba(216,204,227,.16)}
+  .hero-grid > .hero-lineup .lineup-session{margin-bottom:14px}
+}
 </style>
 </head>
 <body>
@@ -467,14 +474,22 @@ a{color:inherit}
 
     <div class="hero-lineup">
       <p class="lineup-label">On stage</p>
-      <ul aria-label="연사">
-        <li><b>김진아</b><span>GS그룹 오픈이노베이션 총괄</span></li>
-        <li><b>박의경</b><span>두들린 (그리팅) Head of Business</span></li>
-        <li><b>박희원</b><span>오픈서베이 PM Director</span></li>
-        <li><b>권남령</b><span>SANMU Concepts 글로벌 비즈니스 총괄</span></li>
-        <li><b>김이레</b><span>AI 스타트업 B2B 마케터</span></li>
-        <li><b>장희원</b><span>낼나 공동창업자 · 대표</span></li>
-      </ul>
+      <div class="lineup-group">
+        <p class="lineup-session"><span>세션 1</span>AI 시대의 커리어</p>
+        <ul aria-label="세션 1 연사">
+          <li><b>권남령</b><span>SANMU Concepts 글로벌 비즈니스 총괄</span></li>
+          <li><b>김이레</b><span>AI 스타트업 B2B 마케터</span></li>
+          <li><b>장희원</b><span>낼나 공동창업자 · 대표</span></li>
+        </ul>
+      </div>
+      <div class="lineup-group">
+        <p class="lineup-session"><span>세션 2</span>AI 시대의 리더십</p>
+        <ul aria-label="세션 2 연사">
+          <li><b>김진아</b><span>GS그룹 오픈이노베이션 총괄</span></li>
+          <li><b>박의경</b><span>두들린 (그리팅) Head of Business</span></li>
+          <li><b>박희원</b><span>오픈서베이 PM Director</span></li>
+        </ul>
+      </div>
     </div>
   </div>
 </header>
