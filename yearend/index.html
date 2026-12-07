@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>알리연말정산 2026 | Allies on Stage</title>
-<meta name="description" content="AI 시대의 커리어와 리더십. 두 개의 무대에서 듣고, 나의 연말정산서를 쓰고, 서로의 한 해를 나누는 알리연 연말 컨퍼런스. 2026년 12월 12일(토), 서울 역삼. 참가 신청 11월 30일(월) 마감." />
+<meta name="description" content="AI 시대의 커리어와 리더십. 두 개의 무대에서 듣고, 나의 연말정산서를 쓰고, 서로의 한 해를 나누는 알리연 연말 컨퍼런스. 2026년 12월 12일(토), 서울 역삼. 참가 신청 12월 7일(월) 마감." />
 <link rel="canonical" href="https://allyeon.org/yearend/" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="알리연말정산 2026 | Allies on Stage" />
@@ -31,7 +31,7 @@
   "eventStatus": "https://schema.org/EventScheduled",
   "location": { "@type": "Place", "name": "서울 역삼 인근 (정확한 위치는 참석 확정자에게 개별 안내)", "address": { "@type": "PostalAddress", "addressLocality": "Seoul", "addressCountry": "KR" } },
   "organizer": { "@type": "Organization", "name": "Allyeon 알리연", "url": "https://allyeon.org/" },
-  "offers": { "@type": "Offer", "price": "30000", "priceCurrency": "KRW", "availability": "https://schema.org/InStock", "validThrough": "2026-11-30T23:59:59+09:00", "url": "https://allyeon.org/yearend/" },
+  "offers": { "@type": "Offer", "price": "30000", "priceCurrency": "KRW", "availability": "https://schema.org/InStock", "validThrough": "2026-12-07T23:59:59+09:00", "url": "https://allyeon.org/yearend/" },
   "maximumAttendeeCapacity": 100
 }
 </script>
@@ -392,6 +392,31 @@ a{color:inherit}
 .invite p:not(.block-en){margin-top:10px;color:var(--muted);max-width:36em}
 @media (max-width:920px){.invite{grid-template-columns:1fr}.invite .btn{justify-self:start}}
 .footer-dl{display:block;margin-top:6px;font-size:.9rem;color:rgba(233,231,236,.72)}
+
+/* 2026-12 수정: 히어로 영수증 삭제 후 연사 라인업을 오른쪽 열로, 온라인 채널 섹션 */
+@media (min-width:921px){
+  .hero-grid{grid-template-columns:1.15fr .85fr;gap:72px}
+  .hero-grid > .hero-lineup{margin-top:0;padding:30px 32px 32px;border-top:none;border:1px solid rgba(216,204,227,.22);border-radius:18px;background:rgba(35,50,71,.55);backdrop-filter:blur(2px);max-width:none}
+  .hero-grid > .hero-lineup .lineup-label{font-size:1.5rem;margin-bottom:18px}
+  .hero-grid > .hero-lineup ul{grid-template-columns:1fr;gap:18px;position:relative;padding-left:30px}
+  .hero-grid > .hero-lineup ul::before{content:"";position:absolute;left:5px;top:10px;bottom:10px;width:1px;background:rgba(216,204,227,.3)}
+  .hero-grid > .hero-lineup li{position:relative}
+  .hero-grid > .hero-lineup li::before{content:"";position:absolute;left:-30px;top:.42em;width:11px;height:11px;border-radius:50%;border:1.5px solid var(--lilac);background:var(--navy);box-sizing:border-box}
+  .hero-grid > .hero-lineup li b{font-size:1.12rem}
+}
+@media (max-width:920px){.hero-grid{gap:0}}
+#stories .block-head{max-width:780px}
+.channels{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.channel{display:flex;flex-direction:column;align-items:flex-start;padding:28px 26px 24px;border-radius:16px;background:var(--fog);color:var(--ink);text-decoration:none;border:1.5px solid transparent;transition:border-color .2s,transform .2s,background .2s}
+.channel:hover{border-color:var(--plum);transform:translateY(-3px);background:#fff}
+.ch-icon{width:48px;height:48px;border-radius:50%;background:var(--plum);color:var(--white);display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.ch-icon svg{width:24px;height:24px}
+.ch-name{font-family:var(--serif);font-style:italic;font-size:1.5rem;font-weight:600;color:var(--plum);line-height:1.1}
+.ch-handle{margin-top:4px;font-size:.9rem;color:var(--muted)}
+.ch-desc{margin-top:14px;font-weight:600;font-size:1.02rem;line-height:1.5}
+.ch-go{margin-top:20px;font-size:.9rem;font-weight:600;color:var(--rose)}
+#stories + #format{border-top:1px solid var(--line)}
+@media (max-width:920px){.channels{grid-template-columns:1fr;gap:12px}.channel{display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"icon name go" "icon handle go" "icon desc go";column-gap:16px;align-items:center;padding:20px}.ch-icon{grid-area:icon;margin:0}.ch-name{grid-area:name;font-size:1.3rem}.ch-handle{grid-area:handle}.ch-desc{grid-area:desc;margin-top:6px;font-size:.95rem}.ch-go{grid-area:go;margin:0;font-size:0}.ch-go span{font-size:1.2rem}}
 </style>
 </head>
 <body>
@@ -436,43 +461,21 @@ a{color:inherit}
       </div>
       <div class="hero-ctas">
         <a class="btn btn-primary" data-link="apply" data-fallback="#join" href="#join">참가 신청</a>
-        <p class="hero-deadline"><b><span class="dday" data-dday></span>11월 30일(월) 23:59 신청 마감</b><span>개인 참가 신청 70명 선착순</span></p>
-      </div>
-      <div class="hero-lineup">
-        <p class="lineup-label">On stage</p>
-        <ul aria-label="연사">
-          <li><b>김진아</b><span>GS그룹 오픈이노베이션 총괄</span></li>
-          <li><b>박의경</b><span>두들린 (그리팅) Head of Business</span></li>
-          <li><b>박희원</b><span>오픈서베이 PM Director</span></li>
-          <li><b>권남령</b><span>SANMU Concepts 글로벌 비즈니스 총괄</span></li>
-          <li><b>김이레</b><span>AI 스타트업 B2B 마케터</span></li>
-          <li><b>장희원</b><span>낼나 공동창업자 · 대표</span></li>
-        </ul>
+        <p class="hero-deadline"><b><span class="dday" data-dday></span>12월 7일(월) 자정 신청 마감</b></p>
       </div>
     </div>
 
-    <aside class="receipt statement" aria-label="2026 알리연 정산 내역">
-      <div class="receipt-head">
-        <span class="receipt-title">2026 알리연 정산 내역</span>
-        <span class="receipt-meta">Apr. to Dec.</span>
-      </div>
-      <ul class="ledger">
-        <li><span class="d">04월</span>첫 오프라인 모임<span class="dots"></span><b>70명</b></li>
-        <li><span class="d">06월</span>두 번째 오프라인 모임<span class="dots"></span><b>50명</b></li>
-        <li><span class="d">07~10월</span>온라인 소모임 시즌 1<span class="dots"></span><b>11개</b></li>
-        <li><span class="d">~11월</span>크고 작은 만남들<span class="dots"></span><b class="pending">계속</b></li>
+    <div class="hero-lineup">
+      <p class="lineup-label">On stage</p>
+      <ul aria-label="연사">
+        <li><b>김진아</b><span>GS그룹 오픈이노베이션 총괄</span></li>
+        <li><b>박의경</b><span>두들린 (그리팅) Head of Business</span></li>
+        <li><b>박희원</b><span>오픈서베이 PM Director</span></li>
+        <li><b>권남령</b><span>SANMU Concepts 글로벌 비즈니스 총괄</span></li>
+        <li><b>김이레</b><span>AI 스타트업 B2B 마케터</span></li>
+        <li><b>장희원</b><span>낼나 공동창업자 · 대표</span></li>
       </ul>
-      <div class="carry">
-        <p class="carry-label">그리고 올해의 마지막 줄</p>
-        <div class="carry-row">
-          <span>12월 12일 알리연말정산<small>Allies on Stage</small></span>
-          <b>100명</b>
-        </div>
-      </div>
-      <div class="barcode" aria-hidden="true"></div>
-      <p class="barcode-no">ALLYEON 2026 1212</p>
-      <div class="stamp" aria-hidden="true">Allies<br/>on Stage</div>
-    </aside>
+    </div>
   </div>
 </header>
 
@@ -486,9 +489,7 @@ a{color:inherit}
         <h2>올해의 일, 함께 정산해요</h2>
       </div>
       <div class="about-body">
-        <p>연말정산은 한 해 동안 놓친 것을 돌려받는 시간이죠. 알리연말정산도 그런 자리가 되었으면 해요.</p>
-        <p>AI가 일의 풍경을 빠르게 바꿔놓은 한 해였어요. 그 속에서 각자 버티고, 시도하고, 배운 것들이 있을 거예요. 혼자 품고 있던 고민과 답을 꺼내 놓고, 먼저 걸어간 선배와 옆에서 걷는 동료에게서 돌려받는 오후를 준비했어요.</p>
-        <p>알리연은 AI와 스타트업 업계에서 일하는 사람들이 회사 밖에서 서로의 동료가 되는 커뮤니티예요. 4월의 첫 만남에서 시작된 올해의 연결을 12월, 가장 큰 무대에서 함께 정산합니다.</p>
+        <p>연말정산은 한 해 동안 놓친 것을 돌려받는 시간이죠. AI가 일의 풍경을 바꿔놓은 올해, 각자 버티고 시도하며 배운 것들을 꺼내 놓고 먼저 걸어간 선배와 옆에서 걷는 동료에게서 돌려받는 오후를 준비했어요.</p>
       </div>
     </div>
     <div class="about-quote">
@@ -542,8 +543,41 @@ a{color:inherit}
       </article>
     </div>
     <div class="cta-strip">
-      <p>두 개의 무대, 객석에서 함께해요<small>개인 참가 신청 70명 선착순 · 11월 30일(월) 마감</small></p>
+      <p>두 개의 무대, 객석에서 함께해요<small>12월 7일(월) 자정 신청 마감</small></p>
       <a class="btn btn-primary" data-link="apply" href="#join">참가 신청</a>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="stories">
+  <div class="wrap">
+    <div class="block-head">
+      <p class="block-en">Before the stage</p>
+      <h2>온라인에서 미리 만나는 연사 분들의 이야기</h2>
+      <p>무대에 오르기 전, 연사 분들의 인터뷰 영상을 알리연 채널에서 먼저 만나보세요.</p>
+    </div>
+    <div class="channels">
+      <a class="channel" href="https://www.instagram.com/allyeon_community/" target="_blank" rel="noopener">
+        <span class="ch-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></span>
+        <span class="ch-name">Instagram</span>
+        <span class="ch-handle">@allyeon_community</span>
+        <span class="ch-desc">릴스로 만나는 연사 인터뷰</span>
+        <span class="ch-go">보러 가기 <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="channel" href="https://www.youtube.com/@hello_allyeon" target="_blank" rel="noopener">
+        <span class="ch-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.2 L15 12 L10 14.8 Z" fill="currentColor"/></svg></span>
+        <span class="ch-name">YouTube</span>
+        <span class="ch-handle">@hello_allyeon</span>
+        <span class="ch-desc">영상으로 듣는 연사 인터뷰</span>
+        <span class="ch-go">보러 가기 <span aria-hidden="true">&rarr;</span></span>
+      </a>
+      <a class="channel" href="https://www.linkedin.com/company/142875242/" target="_blank" rel="noopener">
+        <span class="ch-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10.5 V16.5 M8 7.6 V7.8 M11.5 16.5 V10.5 M11.5 13 C11.5 11.2 16 10.4 16 13 V16.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        <span class="ch-name">LinkedIn</span>
+        <span class="ch-handle">Allyeon 알리연</span>
+        <span class="ch-desc">연사 소개와 행사 소식</span>
+        <span class="ch-go">보러 가기 <span aria-hidden="true">&rarr;</span></span>
+      </a>
     </div>
   </div>
 </section>
@@ -630,7 +664,7 @@ a{color:inherit}
     </div>
     <p class="tt-note">세부 시간은 연사 확정에 따라 조금 달라질 수 있어요.</p>
     <div class="cta-strip">
-      <p>12월 12일 토요일 오후, 올해의 정산을 함께해요<small>참가비 30,000원 · 11월 30일(월) 23:59 신청 마감</small></p>
+      <p>12월 12일 토요일 오후, 올해의 정산을 함께해요<small>참가비 30,000원 · 12월 7일(월) 자정 신청 마감</small></p>
       <a class="btn btn-primary" data-link="apply" href="#join">참가 신청</a>
     </div>
   </div>
@@ -646,14 +680,14 @@ a{color:inherit}
       <ul class="info">
         <li><span class="k">일시</span><span class="v">2026년 12월 12일 토요일 오후<small>13:30 입장, 17:45 종료 예정</small></span></li>
         <li><span class="k">장소</span><span class="v">서울 역삼 인근<small>정확한 위치는 참석 확정자분들께 개별 안내해요</small></span></li>
-        <li><span class="k">규모</span><span class="v">약 100명<small>개인 참가 신청은 70명 선착순으로 받아요</small></span></li>
+        <li><span class="k">규모</span><span class="v">약 100명</span></li>
         <li><span class="k">참가비</span><span class="v">30,000원<small>참가자 전원에게 현금영수증을 발급해드려요</small></span></li>
-        <li class="hl"><span class="k">신청 마감</span><span class="v">11월 30일(월) 23:59<small>신청서 작성 후 참가비 입금까지 마치면 참가가 확정돼요</small></span></li>
+        <li class="hl"><span class="k">신청 마감</span><span class="v">12월 7일(월) 자정<small>신청서 작성 후 참가비 입금까지 마치면 참가가 확정돼요</small></span></li>
         <li><span class="k">환불</span><span class="v">12월 4일(금)까지 100% 환불<small>hello@allyeon.org로 메일 주신 건에 한해요. 12월 5일부터는 음식 준비와 굿즈 제작으로 환불이 어려워요</small></span></li>
       </ul>
       <div class="notify">
-        <h3>참가 신청은 11월 30일(월)에 마감돼요</h3>
-        <p>개인 참가 신청은 70명 선착순이에요. 신청서를 보내고 참가비를 입금하시면 참석 확정과 정확한 장소를 문자와 메일로 전해드려요.</p>
+        <h3>참가 신청은 12월 7일(월) 자정에 마감돼요</h3>
+        <p>신청서를 보내고 참가비를 입금하시면 참석 확정과 정확한 장소를 문자와 메일로 전해드려요.</p>
         <a class="btn btn-primary" data-link="apply" href="#">참가 신청하기</a>
         <div class="stamp square" aria-hidden="true" data-dday-stamp>접수 중</div>
       </div>
@@ -678,7 +712,7 @@ a{color:inherit}
       </details>
       <details>
         <summary>참가는 어떻게 확정되나요?</summary>
-        <p>신청서를 작성하고 참가비를 입금하시면 참가가 확정돼요. 확정 안내와 정확한 장소는 문자와 메일로 보내드려요. 신청 마감은 11월 30일(월) 23:59예요.</p>
+        <p>신청서를 작성하고 참가비를 입금하시면 참가가 확정돼요. 확정 안내와 정확한 장소는 문자와 메일로 보내드려요. 신청 마감은 12월 7일(월) 자정이에요.</p>
       </details>
       <details>
         <summary>연말정산서는 미리 써 가야 하나요?</summary>
@@ -749,7 +783,7 @@ a{color:inherit}
     <div>
       <p class="block-en">Sponsor</p>
       <h2>이 무대를 함께 만들 후원사를 찾고 있어요</h2>
-      <p>현금 후원과 함께 다과, 굿즈, 서비스 이용권 같은 현물 후원도 환영해요. 후원 접수는 11월 30일(월)에 마감돼요.</p>
+      <p>현금 후원과 함께 다과, 굿즈, 서비스 이용권 같은 현물 후원도 환영해요. 후원 접수는 12월 7일(월)에 마감돼요.</p>
     </div>
     <a class="btn btn-outline" href="sponsor.html">후원사로 함께하기</a>
   </div>
@@ -759,7 +793,7 @@ a{color:inherit}
 
 <footer class="footer">
   <div class="wrap">
-    <div class="footer-closing"><b>See you on stage</b>2026년 알리연 정산은 12월 12일에 마감됩니다<small class="footer-dl">참가 신청 마감 11월 30일(월) 23:59</small><div class="footer-cta"><a class="btn btn-primary" data-link="apply" href="#join">참가 신청</a></div></div>
+    <div class="footer-closing"><b>See you on stage</b>2026년 알리연 정산은 12월 12일에 마감됩니다<small class="footer-dl">참가 신청 마감 12월 7일(월) 자정</small><div class="footer-cta"><a class="btn btn-primary" data-link="apply" href="#join">참가 신청</a></div></div>
     <div class="footer-inner">
       <a class="brand" href="https://allyeon.org/">Allyeon</a>
       <div class="footer-links">
@@ -781,7 +815,7 @@ const LINKS = {
 };
 /* 신청 마감 D-day: 한국 시간 기준으로 계산하고, 마감이 지나면 D-day 표시를 숨겨요 */
 (function(){
-  const deadline = new Date("2026-11-30T23:59:59+09:00");
+  const deadline = new Date("2026-12-07T23:59:59+09:00");
   const now = new Date();
   const kstDay = function(d){ const k = new Date(d.getTime() + 9 * 3600e3); return Date.UTC(k.getUTCFullYear(), k.getUTCMonth(), k.getUTCDate()); };
   const days = Math.round((kstDay(deadline) - kstDay(now)) / 864e5);
