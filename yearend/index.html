@@ -4,13 +4,12 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>알리연말정산 2026 | Allies on Stage</title>
-<meta name="description" content="AI 시대의 커리어와 리더십. 두 개의 무대에서 듣고, 나의 연말정산서를 쓰고, 서로의 한 해를 나누는 알리연 연말 컨퍼런스. 2026년 12월 12일(토), 서울 역삼. 참가 신청 12월 7일(월) 마감." />
+<meta name="description" content="알리연 연말 컨퍼런스 알리연말정산 2026이 성황리에 마무리되었습니다. 2026년 12월 12일(토), AI 시대의 커리어와 리더십 두 개의 무대에서 듣고, 연말정산서를 쓰고, 서로의 한 해를 나눴어요." />
 <link rel="canonical" href="https://allyeon.org/yearend/" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="알리연말정산 2026 | Allies on Stage" />
-<meta property="og:description" content="AI 시대의 커리어와 리더십. 한 해를 함께 정산하는 알리연 연말 컨퍼런스. 12월 12일(토), 서울 역삼." />
+<meta property="og:description" content="알리연말정산 2026, 성황리에 마쳤어요. 함께 올해를 정산해 주신 모든 분께 감사드려요." />
 <meta property="og:url" content="https://allyeon.org/yearend/" />
-<!-- TODO: 행사 전용 OG 이미지(1200x630) 제작 후 같은 폴더에 og-yearend.png로 업로드 -->
 <meta property="og:image" content="https://allyeon.org/yearend/og-yearend.png" />
 <meta name="twitter:card" content="summary_large_image" />
 
@@ -29,9 +28,8 @@
   "endDate": "2026-12-12T17:45:00+09:00",
   "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
   "eventStatus": "https://schema.org/EventScheduled",
-  "location": { "@type": "Place", "name": "서울 역삼 인근 (정확한 위치는 참석 확정자에게 개별 안내)", "address": { "@type": "PostalAddress", "addressLocality": "Seoul", "addressCountry": "KR" } },
+  "location": { "@type": "Place", "name": "서울 역삼", "address": { "@type": "PostalAddress", "addressLocality": "Seoul", "addressCountry": "KR" } },
   "organizer": { "@type": "Organization", "name": "Allyeon 알리연", "url": "https://allyeon.org/" },
-  "offers": { "@type": "Offer", "price": "30000", "priceCurrency": "KRW", "availability": "https://schema.org/InStock", "validThrough": "2026-12-07T23:59:59+09:00", "url": "https://allyeon.org/yearend/" },
   "maximumAttendeeCapacity": 100
 }
 </script>
@@ -424,6 +422,44 @@ a{color:inherit}
   .hero-grid > .hero-lineup .lineup-group + .lineup-group{margin-top:26px;padding-top:22px;border-top:1px solid rgba(216,204,227,.16)}
   .hero-grid > .hero-lineup .lineup-session{margin-bottom:14px}
 }
+/* 2026-12-18 행사 종료 버전 */
+.done-badge{display:inline-flex;align-items:center;gap:8px;height:30px;padding:0 14px;border-radius:999px;background:var(--rose);color:var(--white);font-size:.88rem;font-weight:700;letter-spacing:.01em;margin-bottom:18px}
+.thanks-note{margin-top:22px;padding-top:18px;border-top:1px solid rgba(216,204,227,.25);font-size:.98rem;color:var(--lilac);max-width:30em}
+.notify .btns{display:flex;flex-wrap:wrap;gap:10px}
+/* 2026-12-18 포토 앨범, 세션 요약 버튼 */
+.notify .btn-block{display:flex;width:100%;margin-top:12px;gap:8px}
+.album-block{padding-bottom:80px}
+.album-stage{position:relative;border-radius:16px;overflow:hidden;background:#161f2d}
+.album-track{display:flex;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;width:100%;height:min(calc((100vw - 48px) * 2 / 3), 72vh, 688px);outline:none}
+.album-track::-webkit-scrollbar{display:none}
+.album-track:focus-visible{box-shadow:inset 0 0 0 3px var(--rose)}
+.album-slide{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.album-slide img{width:100%;height:100%;object-fit:contain;display:block}
+.album-nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.88);color:var(--navy);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.25);transition:background .2s,opacity .2s}
+.album-nav:hover{background:#fff}
+.album-nav[disabled]{opacity:0;pointer-events:none}
+.album-nav svg{width:22px;height:22px}
+.album-nav.prev{left:16px}
+.album-nav.next{right:16px}
+.album-bar{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 2px 14px;border-bottom:1px solid var(--line)}
+.album-cap{font-weight:700;color:var(--plum);font-size:1.02rem}
+.album-count{font-size:.9rem;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.album-count b{color:var(--ink)}
+.album-thumbs{display:flex;gap:8px;overflow-x:auto;padding:14px 2px 4px;scrollbar-width:thin}
+.album-thumb{flex:0 0 auto;padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;cursor:pointer;background:none;opacity:.55;transition:opacity .2s,border-color .2s}
+.album-thumb img{display:block;width:96px;height:64px;object-fit:cover}
+.album-thumb:hover{opacity:.9}
+.album-thumb.on{opacity:1;border-color:var(--plum)}
+@media (max-width:920px){.album-track{height:min(calc((100vw - 48px) * 3 / 4), 70vh)}.album-nav{width:40px;height:40px}.album-nav.prev{left:10px}.album-nav.next{right:10px}.album-thumb img{width:72px;height:48px}}
+/* 2026-12-18 사진 크레딧, 세션 요약 링크 */
+.photo-credit{display:inline-block;margin-left:14px;font-family:var(--serif);font-style:italic;font-size:1.08rem;color:var(--rose);white-space:nowrap}
+.recap-link{margin-top:20px;display:flex;align-items:center;gap:12px 20px;padding:24px 28px;border-radius:16px;background:var(--navy);color:var(--fog);text-decoration:none;border:1.5px solid transparent;transition:background .2s,transform .2s}
+.recap-link:hover{background:var(--plum);transform:translateY(-2px)}
+.recap-en{font-family:var(--serif);font-style:italic;color:var(--rose);font-size:1.25rem;white-space:nowrap}
+.recap-title{flex:1;font-weight:700;font-size:1.08rem;color:#fff;letter-spacing:-.01em}
+.recap-by{font-weight:500;color:var(--lilac)}
+.recap-go{width:40px;height:40px;border-radius:50%;background:var(--lilac);color:var(--navy);display:flex;align-items:center;justify-content:center;font-size:1.1rem;flex-shrink:0}
+@media (max-width:920px){.recap-link{flex-wrap:wrap;padding:20px 22px}.recap-en{width:100%;font-size:1.1rem}.recap-title{font-size:1rem}.photo-credit{display:block;margin:4px 0 0}}
 </style>
 </head>
 <body>
@@ -433,14 +469,12 @@ a{color:inherit}
     <a class="brand" href="https://allyeon.org/">Allyeon</a>
     <button class="nav-toggle" aria-label="메뉴 열기" aria-expanded="false" aria-controls="navLinks"><span></span><span></span><span></span></button>
     <ul class="nav-links" id="navLinks">
-      <li><a href="#about">행사 소개</a></li>
+      <li><a href="#photos">현장 사진</a></li>
       <li><a href="#sessions">세션</a></li>
-      <li><a href="#networking">연말정산서</a></li>
-      <li><a href="#timetable">타임테이블</a></li>
-      <li><a href="#join">참가 안내</a></li>
-      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#thanks">감사 인사</a></li>
+      <li><a href="#team">함께 만든 사람들</a></li>
     </ul>
-    <a class="nav-cta" data-link="apply" href="#join">참가 신청</a>
+    <a class="nav-cta" href="https://allyeon.org/">알리연 홈</a>
   </div>
 </nav>
 
@@ -457,18 +491,20 @@ a{color:inherit}
 
   <div class="wrap hero-grid">
     <div>
+      <span class="done-badge">성황리에 마쳤어요</span>
       <p class="hero-kicker">알리연 연말 컨퍼런스</p>
       <h1>알리연말정산<span class="year">2026</span></h1>
       <p class="hero-en">Allies on Stage</p>
-      <p class="hero-lede">AI 시대에 일하는 우리는 올해 무엇을 남겼을까요. 커리어와 리더십, 두 개의 무대에서 듣고, 나의 연말정산서를 쓰고, 서로의 한 해를 나누며 2026년을 함께 정산해요.</p>
+      <p class="hero-lede">AI 시대에 일하는 우리는 올해 무엇을 남겼을까요. 12월 12일 오후, 커리어와 리더십 두 개의 무대에서 듣고, 나의 연말정산서를 쓰고, 서로의 한 해를 나누며 2026년을 함께 정산했어요.</p>
       <div class="hero-facts">
-        <span class="fact">2026년 12월 12일 토요일 오후</span>
-        <span class="fact">서울 역삼 인근</span>
-        <span class="fact">참가비 30,000원</span>
+        <span class="fact">2026년 12월 12일 토요일</span>
+        <span class="fact">서울 역삼</span>
+        <span class="fact">두 개의 세션 · 연사 6명</span>
       </div>
+      <p class="thanks-note">객석을 채워주신 참가자분들, 무대에 올라주신 연사분들, 함께 준비한 TF와 후원사 모두 고맙습니다.</p>
       <div class="hero-ctas">
-        <a class="btn btn-primary" data-link="apply" data-fallback="#join" href="#join">참가 신청</a>
-        <p class="hero-deadline"><b><span class="dday" data-dday></span>12월 7일(월) 자정 신청 마감</b></p>
+        <a class="btn btn-primary" href="#photos">현장 사진 보기</a>
+        <a class="btn btn-ghost" href="#thanks">감사 인사</a>
       </div>
     </div>
 
@@ -495,30 +531,60 @@ a{color:inherit}
 </header>
 
 <main>
-
-<section class="block" id="about">
-  <div class="wrap about-grid">
-    <div>
-      <div class="block-head">
-        <p class="block-en">About</p>
-        <h2>올해의 일, 함께 정산해요</h2>
-      </div>
-      <div class="about-body">
-        <p>연말정산은 한 해 동안 놓친 것을 돌려받는 시간이죠. AI가 일의 풍경을 바꿔놓은 올해, 각자 버티고 시도하며 배운 것들을 꺼내 놓고 먼저 걸어간 선배와 옆에서 걷는 동료에게서 돌려받는 오후를 준비했어요.</p>
-      </div>
-    </div>
-    <div class="about-quote">
-      <p>올해 쓴 시간과 마음, 해낸 것과 놓친 것. 그 정산을 혼자 하지 않아도 괜찮아요.</p>
-      <small>세션에서 듣고, 나의 연말정산서를 쓰고, 서로의 정산서를 나누며 한 해를 마무리해요.</small>
-    </div>
-  </div>
+<section class="block album-block" id="photos">
   <div class="wrap">
-    <div class="peers">
-      <p class="peers-head">이런 동료들이 함께해요<small>지난 4월 모임 참가자 68명의 신청서 응답 기준</small></p>
-      <div class="peers-stats">
-        <div><b>65%</b><span>경력 6년 차 이상</span></div>
-        <div><b>47%</b><span>창업자, 리더, 팀장급</span></div>
-        <div><b>66%</b><span>스타트업, 1인 기업 소속</span></div>
+    <div class="block-head">
+      <p class="block-en">Photo album</p>
+      <h2>그날의 장면</h2>
+      <p>12월 12일 오후, 알리연말정산 2026의 순간들을 넘겨보세요.<span class="photo-credit">photo by 이선영</span></p>
+    </div>
+    <div class="album" aria-roledescription="carousel" aria-label="알리연말정산 2026 현장 사진">
+      <div class="album-stage">
+        <ul class="album-track" tabindex="0" aria-label="사진 목록, 좌우 화살표 키로 넘겨볼 수 있어요">
+          <li class="album-slide" data-cap="오프닝" aria-label="1 / 19"><img src="photos/01.jpg" alt="알리연말정산 2026 오프닝에서 인사하는 김지영 총괄" width="1800" height="1200" decoding="async"></li>
+          <li class="album-slide" data-cap="세션 1. AI 시대의 커리어" aria-label="2 / 19"><img src="photos/02.jpg" alt="세션 1 연사들이 2026년의 배움을 나누는 모습" width="1800" height="1200" loading="lazy" decoding="async"></li>
+          <li class="album-slide" data-cap="세션 1. AI 시대의 커리어" aria-label="3 / 19"><img src="photos/03.jpg" alt="세션 1 연사와 진행자가 함께 웃으며 박수 치는 모습" width="1800" height="1200" loading="lazy" decoding="async"></li>
+          <li class="album-slide" data-cap="세션 1. AI 시대의 커리어" aria-label="4 / 19"><img src="photos/04.jpg" alt="세션 1 연사가 마이크를 들고 이야기하는 모습" width="1800" height="1200" loading="lazy" decoding="async"></li>
+          <li class="album-slide" data-cap="세션 1. AI 시대의 커리어" aria-label="5 / 19"><img src="photos/05.jpg" alt="세션 1 연사가 이야기하는 모습" width="1200" height="1800" loading="lazy" decoding="async"></li>
+          <li class="album-slide" data-cap="세션 1. AI 시대의 커리어" aria-label="6 / 19"><img src="photos/06.jpg" alt="세션 1 연사가 이야기하는 모습" width="1200" height="1800" loading="lazy" decoding="async"></li>
+          <li class="album-slide" data-cap="세션 1. AI 시대의 커리어" aria-label="7 / 19"><img src="photos/07.jpg" alt="세션 1 연사가 이야기하는 모습" width="1200" height="1800" loading="lazy" decoding="async"></li>
+          <li class="album-slide" data-cap="후원사 소개" aria-label="8 / 19"><img src="photos/08.jpg" alt="후원사 버즈비랩 소개" width="1800" height="1200" loading="lazy" decoding="async"></li>
+          <li class="album-slide" data-cap="후원사 소개" aria-label="9 / 19"><img src="photos/09.jpg" alt="후원사 JOINT 소개" width="1200" height="1800" loading="lazy" decoding="async"></li>
+          <li class="album-slide" data-cap="후원사 소개" aria-label="10 / 19"><img src="photos/10.jpg" alt="후원사 웰니스하우스서울 소개" width="1800" height="1200" loading="lazy" decoding="async"></li>
+          <li class="album-slide" data-cap="후원사 소개" aria-label="11 / 19"><img src="photos/11.jpg" alt="후원사 믹순 소개" width="1800" height="1200" loading="lazy" decoding="async"></li>
+          <li class="album-slide" data-cap="세션 2. AI 시대의 리더십" aria-label="12 / 19"><img src="photos/12.jpg" alt="세션 2 무대에 오른 진행자와 연사 세 명" width="1800" height="1200" loading="lazy" decoding="async"></li>
+          <li class="album-slide" data-cap="세션 2. AI 시대의 리더십" aria-label="13 / 19"><img src="photos/13.jpg" alt="좋은 리더십에 대한 질문을 함께 듣는 참가자들" width="1800" height="1200" loading="lazy" decoding="async"></li>
+          <li class="album-slide" data-cap="세션 2. AI 시대의 리더십" aria-label="14 / 19"><img src="photos/14.jpg" alt="객석을 가득 채운 참가자들과 세션 2 무대" width="1800" height="1200" loading="lazy" decoding="async"></li>
+          <li class="album-slide" data-cap="세션 2. AI 시대의 리더십" aria-label="15 / 19"><img src="photos/15.jpg" alt="세션 2 연사가 이야기하는 모습" width="1200" height="1800" loading="lazy" decoding="async"></li>
+          <li class="album-slide" data-cap="세션 2. AI 시대의 리더십" aria-label="16 / 19"><img src="photos/16.jpg" alt="세션 2 연사가 웃으며 이야기하는 모습" width="1200" height="1800" loading="lazy" decoding="async"></li>
+          <li class="album-slide" data-cap="세션 2. AI 시대의 리더십" aria-label="17 / 19"><img src="photos/17.jpg" alt="세션 2 진행을 맡은 김지영 총괄" width="1200" height="1800" loading="lazy" decoding="async"></li>
+          <li class="album-slide" data-cap="클로징" aria-label="18 / 19"><img src="photos/18.jpg" alt="클로징의 경품 추첨과 인스타그램 이벤트 안내" width="1800" height="1200" loading="lazy" decoding="async"></li>
+          <li class="album-slide" data-cap="클로징" aria-label="19 / 19"><img src="photos/19.jpg" alt="알리연말정산 2026 참가자와 연사, 운영진 단체 사진" width="1800" height="984" loading="lazy" decoding="async"></li>
+        </ul>
+        <button class="album-nav prev" type="button" aria-label="이전 사진"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5 L8 12 L15 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button class="album-nav next" type="button" aria-label="다음 사진"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5 L16 12 L9 19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+      <div class="album-bar"><p class="album-cap" aria-live="polite">오프닝</p><span class="album-count"><b>1</b> / 19</span></div>
+      <div class="album-thumbs">
+        <button class="album-thumb" type="button" aria-label="1번째 사진 보기"><img src="photos/t01.jpg" alt="" width="120" height="80" loading="lazy"></button>
+        <button class="album-thumb" type="button" aria-label="2번째 사진 보기"><img src="photos/t02.jpg" alt="" width="120" height="80" loading="lazy"></button>
+        <button class="album-thumb" type="button" aria-label="3번째 사진 보기"><img src="photos/t03.jpg" alt="" width="120" height="80" loading="lazy"></button>
+        <button class="album-thumb" type="button" aria-label="4번째 사진 보기"><img src="photos/t04.jpg" alt="" width="120" height="80" loading="lazy"></button>
+        <button class="album-thumb" type="button" aria-label="5번째 사진 보기"><img src="photos/t05.jpg" alt="" width="120" height="80" loading="lazy"></button>
+        <button class="album-thumb" type="button" aria-label="6번째 사진 보기"><img src="photos/t06.jpg" alt="" width="120" height="80" loading="lazy"></button>
+        <button class="album-thumb" type="button" aria-label="7번째 사진 보기"><img src="photos/t07.jpg" alt="" width="120" height="80" loading="lazy"></button>
+        <button class="album-thumb" type="button" aria-label="8번째 사진 보기"><img src="photos/t08.jpg" alt="" width="120" height="80" loading="lazy"></button>
+        <button class="album-thumb" type="button" aria-label="9번째 사진 보기"><img src="photos/t09.jpg" alt="" width="120" height="80" loading="lazy"></button>
+        <button class="album-thumb" type="button" aria-label="10번째 사진 보기"><img src="photos/t10.jpg" alt="" width="120" height="80" loading="lazy"></button>
+        <button class="album-thumb" type="button" aria-label="11번째 사진 보기"><img src="photos/t11.jpg" alt="" width="120" height="80" loading="lazy"></button>
+        <button class="album-thumb" type="button" aria-label="12번째 사진 보기"><img src="photos/t12.jpg" alt="" width="120" height="80" loading="lazy"></button>
+        <button class="album-thumb" type="button" aria-label="13번째 사진 보기"><img src="photos/t13.jpg" alt="" width="120" height="80" loading="lazy"></button>
+        <button class="album-thumb" type="button" aria-label="14번째 사진 보기"><img src="photos/t14.jpg" alt="" width="120" height="80" loading="lazy"></button>
+        <button class="album-thumb" type="button" aria-label="15번째 사진 보기"><img src="photos/t15.jpg" alt="" width="120" height="80" loading="lazy"></button>
+        <button class="album-thumb" type="button" aria-label="16번째 사진 보기"><img src="photos/t16.jpg" alt="" width="120" height="80" loading="lazy"></button>
+        <button class="album-thumb" type="button" aria-label="17번째 사진 보기"><img src="photos/t17.jpg" alt="" width="120" height="80" loading="lazy"></button>
+        <button class="album-thumb" type="button" aria-label="18번째 사진 보기"><img src="photos/t18.jpg" alt="" width="120" height="80" loading="lazy"></button>
+        <button class="album-thumb" type="button" aria-label="19번째 사진 보기"><img src="photos/t19.jpg" alt="" width="120" height="80" loading="lazy"></button>
       </div>
     </div>
   </div>
@@ -529,14 +595,14 @@ a{color:inherit}
     <div class="block-head">
       <p class="block-en">Sessions</p>
       <h2>AI 시대의 일, 두 개의 무대</h2>
-      <p>서로 다른 자리에서 일해온 시니어 연사들이 무대에 올라요. 파이어사이드 챗을 함께 엿듣는 것처럼, 진행자의 질문을 따라가며 시니어 연사들의 인사이트를 얻어가요.<br/><small style="font-size:.88rem">(*일부 주제는 기획 / 연사 섭외 과정에서 수정될 수 있습니다.)</small></p>
+      <p>서로 다른 자리에서 일해온 시니어 연사들이 무대에 올랐어요. 파이어사이드 챗을 함께 엿듣는 것처럼, 진행자의 질문을 따라가며 시니어 연사들의 인사이트를 나눴어요.</p>
     </div>
 
     <div class="sessions">
       <article class="session">
         <span class="session-order">세션 1</span>
         <h3>AI 시대의 커리어</h3>
-        <p>AI로 누구나 그럴듯한 결과물을 만드는 시대, 나를 증명하는 건 결국 나만의 관점과 일하는 방식이에요. 무엇을 AI에 맡기고 무엇을 끝까지 붙잡아야 하는지, 나다운 커리어를 만들어온 선배들에게 들어요.</p>
+        <p>AI로 누구나 그럴듯한 결과물을 만드는 시대, 나를 증명하는 건 결국 나만의 관점과 일하는 방식이에요. 무엇을 AI에 맡기고 무엇을 끝까지 붙잡아야 하는지, 나다운 커리어를 만들어온 선배들에게 들었어요.</p>
         <div class="refund"><span>이 세션의 환급 포인트</span><p>맡길 일과 붙잡을 일, 그리고 나만의 관점</p></div>
         <ul class="people">
           <li class="speaker"><img class="avatar photo" src="data:image/jpeg;base64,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" alt="권남령 연사" loading="lazy" width="64" height="64" /><span><span class="who is-set">권남령</span><span class="org">SANMU Concepts Limited <span class="yrs">· 총 8년 차</span></span><ul class="career"><li>SANMU Concepts Limited 글로벌 비즈니스 총괄</li><li>퍼스트에프엔씨 전략기획실 이사</li><li>조셉앤스테이시, 블랭크코퍼레이션 마케팅 팀장</li></ul></span></li>
@@ -548,7 +614,7 @@ a{color:inherit}
       <article class="session">
         <span class="session-order">세션 2</span>
         <h3>AI 시대의 리더십</h3>
-        <p>직책이 없어도 리더십은 필요해요. 나를 이끄는 것에서 팀을 이끄는 것까지, 사람과 AI가 함께 일하는 시대의 판단과 책임을 세 명의 리더와 이야기해요.</p>
+        <p>직책이 없어도 리더십은 필요해요. 나를 이끄는 것에서 팀을 이끄는 것까지, 사람과 AI가 함께 일하는 시대의 판단과 책임을 세 명의 리더와 이야기했어요.</p>
         <div class="refund"><span>이 세션의 환급 포인트</span><p>직책이 없어도 필요한 리더의 감각</p></div>
         <ul class="people">
           <li class="speaker"><img class="avatar photo" src="data:image/jpeg;base64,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" alt="김진아 연사" loading="lazy" width="64" height="64" /><span><span class="who is-set">김진아</span><span class="org">(주)GS <span class="yrs">· 총 19년 차</span></span><ul class="career"><li>GS그룹 오픈이노베이션 총괄</li><li>두 번의 창업 경험, 알리연의 전신 스여일삶 운영진</li><li>초등학교 졸업을 앞둔 딸을 키우는 워킹맘</li></ul></span></li>
@@ -557,204 +623,83 @@ a{color:inherit}
         </ul>
       </article>
     </div>
-    <div class="cta-strip">
-      <p>두 개의 무대, 객석에서 함께해요<small>12월 7일(월) 자정 신청 마감</small></p>
-      <a class="btn btn-primary" data-link="apply" href="#join">참가 신청</a>
-    </div>
   </div>
 </section>
 
 <section class="block" id="stories">
   <div class="wrap">
     <div class="block-head">
-      <p class="block-en">Before the stage</p>
-      <h2>온라인에서 미리 만나는 연사 분들의 이야기</h2>
-      <p>무대에 오르기 전, 연사 분들의 인터뷰 영상을 알리연 채널에서 먼저 만나보세요.</p>
+      <p class="block-en">After the stage</p>
+      <h2>무대 밖에서 이어지는 이야기</h2>
+      <p>그 날의 장면을 알리연 채널에서 다시 만나보세요.</p>
     </div>
     <div class="channels">
       <a class="channel" href="https://www.instagram.com/allyeon_community/" target="_blank" rel="noopener">
         <span class="ch-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.2" fill="currentColor"/></svg></span>
         <span class="ch-name">Instagram</span>
         <span class="ch-handle">@allyeon_community</span>
-        <span class="ch-desc">릴스로 만나는 연사 인터뷰</span>
+        <span class="ch-desc">릴스로 보는 그날의 현장</span>
         <span class="ch-go">보러 가기 <span aria-hidden="true">&rarr;</span></span>
       </a>
       <a class="channel" href="https://www.youtube.com/@hello_allyeon" target="_blank" rel="noopener">
         <span class="ch-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M10 9.2 L15 12 L10 14.8 Z" fill="currentColor"/></svg></span>
         <span class="ch-name">YouTube</span>
         <span class="ch-handle">@hello_allyeon</span>
-        <span class="ch-desc">영상으로 듣는 연사 인터뷰</span>
+        <span class="ch-desc">영상으로 만나는 알리연 이야기</span>
         <span class="ch-go">보러 가기 <span aria-hidden="true">&rarr;</span></span>
       </a>
       <a class="channel" href="https://www.linkedin.com/company/142875242/" target="_blank" rel="noopener">
         <span class="ch-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10.5 V16.5 M8 7.6 V7.8 M11.5 16.5 V10.5 M11.5 13 C11.5 11.2 16 10.4 16 13 V16.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
         <span class="ch-name">LinkedIn</span>
         <span class="ch-handle">Allyeon 알리연</span>
-        <span class="ch-desc">연사 소개와 행사 소식</span>
+        <span class="ch-desc">행사 후기와 다음 소식</span>
         <span class="ch-go">보러 가기 <span aria-hidden="true">&rarr;</span></span>
       </a>
     </div>
+    <a class="recap-link" href="sessions.html">
+      <span class="recap-en">Session recap</span>
+      <span class="recap-title">2026 알리연말정산 세션 요약본 <span class="recap-by">by 문혜윤</span></span>
+      <span class="recap-go" aria-hidden="true">&rarr;</span>
+    </a>
   </div>
 </section>
 
-<section class="block" id="format">
+<section class="block block-fog" id="thanks">
   <div class="wrap">
     <div class="block-head">
-      <p class="block-en">How it works</p>
-      <h2>듣고 끝나지 않는 컨퍼런스</h2>
+      <p class="block-en">Thank you</p>
+      <h2>2026년의 정산, 함께해 주셔서 고맙습니다</h2>
+      <p>한 해의 끝자락, 토요일 오후를 내어 객석을 채워주신 덕분에 알리연말정산 2026을 성황리에 마칠 수 있었어요. 그날 나눈 이야기와 연결이 내년의 일에도 이어지길 바라요.</p>
     </div>
-    <div class="format">
-      <div class="format-item">
-        <svg viewBox="0 0 56 40" aria-hidden="true"><circle cx="10" cy="20" r="7" fill="#4F3D56"/><circle cx="46" cy="20" r="7" fill="none" stroke="#4F3D56" stroke-width="2"/><path d="M17 20 H39" stroke="#B8848C" stroke-width="2" stroke-dasharray="3 3"/></svg>
-        <h3>같은 주제, 여러 개의 관점</h3>
-        <p>같은 주제라도 다른 자리에서 일해온 시니어들이 함께 무대에 서요. 하나의 정답 대신 서로 다른 경험이 오가는 대화를 듣게 됩니다.</p>
-      </div>
-      <div class="format-item">
-        <svg viewBox="0 0 56 40" aria-hidden="true"><circle cx="28" cy="8" r="6" fill="#4F3D56"/><circle cx="10" cy="32" r="5" fill="none" stroke="#4F3D56" stroke-width="2"/><circle cx="28" cy="32" r="5" fill="none" stroke="#4F3D56" stroke-width="2"/><circle cx="46" cy="32" r="5" fill="none" stroke="#4F3D56" stroke-width="2"/><path d="M28 14 V27 M24 12 L13 28 M32 12 L43 28" stroke="#B8848C" stroke-width="1.5"/></svg>
-        <h3>객석의 질문을 대신 묻는 진행자</h3>
-        <p>커리어 세션은 주니어 진행자가 이끌어요. 객석에서 가장 궁금해할 질문을 같은 눈높이에서 던지고, 연사의 이야기를 내 일로 옮겨 와요.</p>
-      </div>
-      <div class="format-item">
-        <svg viewBox="0 0 56 40" aria-hidden="true"><rect x="6" y="6" width="22" height="28" rx="2" fill="none" stroke="#4F3D56" stroke-width="2"/><path d="M11 14 H23 M11 20 H23 M11 26 H19" stroke="#B8848C" stroke-width="1.5"/><rect x="30" y="6" width="22" height="28" rx="2" fill="#4F3D56"/><path d="M35 14 H47 M35 20 H47 M35 26 H43" stroke="#D8CCE3" stroke-width="1.5"/></svg>
-        <h3>연말정산서로 시작하는 대화</h3>
-        <p>세션 앞뒤로 두 번, 연말정산서를 쓰고 같은 테이블 사람들과 나누는 네트워킹 시간이 있어요. 마지막 네트워킹에는 연사들도 테이블을 돌며 대화에 함께해요.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="block block-fog" id="networking">
-  <div class="wrap">
-    <div class="block-head">
-      <p class="block-en">Networking</p>
-      <h2>나의 연말정산서를 쓰고, 서로 나눠요</h2>
-      <p>올해 무엇을 벌고 무엇을 덜어냈는지, 누구에게 무엇을 돌려받고 싶은지. 한 장의 정산서가 네트워킹의 시작이 돼요.</p>
-    </div>
-
-    <div class="net-grid">
-      <ol class="steps">
-        <li><div><h3>받기</h3><p>체크인할 때 명찰과 함께 빈 연말정산서를 받아요.</p></div></li>
-        <li><div><h3>쓰기</h3><p>두 번의 네트워킹 시간에 한 칸씩 채워요. 세션 전에는 올해를 돌아보며 소득과 공제를, 세션이 끝난 뒤에는 오늘 들은 이야기를 떠올리며 환급 신청과 기부를. 거창하지 않아도 괜찮아요.</p></div></li>
-        <li><div><h3>나누기</h3><p>다 쓴 정산서는 같은 테이블 사람들과 펼쳐 봐요. 마지막 네트워킹에는 연사들도 테이블을 돌며 함께 이야기를 나눠요. 누군가의 환급 신청에 내가 기부할 수 있는 것이 있다면, 그게 바로 오늘의 연결이에요.</p></div></li>
-        <li><div><h3>확인받기</h3><p>정산을 함께한 동료에게 확인란 서명을 받아요. 서명 세 칸을 채우고 단체 사진까지 찍으면 올해의 정산 완료. 정산서는 기념품으로 가져가세요.</p></div></li>
-      </ol>
-
-      <div class="taxform" aria-label="나의 연말정산서 양식 예시">
-        <div class="taxform-top"><span>알리연말정산 2026</span><span>제출처: 오늘 만난 동료</span></div>
-        <div class="taxform-title"><b>2026년 귀속 나의 연말정산서</b><span>성명 ________________</span></div>
-        <div class="taxform-row"><div class="k">소득<small>네트워킹 1 · 올해 내가 얻은 것</small></div><div class="v">해낸 일, 배운 것, 올해 발견한 나다움</div></div>
-        <div class="taxform-row"><div class="k">공제<small>네트워킹 1 · 덜어내고 싶은 것</small></div><div class="v">AI에 맡기고 덜어낼 일과 습관</div></div>
-        <div class="taxform-row"><div class="k">환급 신청<small>네트워킹 2 · 돌려받고 싶은 것</small></div><div class="v">오늘 누군가에게 얻고 싶은 조언, 정보, 연결</div></div>
-        <div class="taxform-row"><div class="k">기부<small>네트워킹 2 · 내가 나눌 수 있는 것</small></div><div class="v">내 경험과 노하우 중 다른 사람에게 줄 수 있는 것</div></div>
-        <div class="taxform-sign"><div class="k">확인란<small>함께 정산한 동료</small></div><div class="s">(서명)</div><div class="s">(서명)</div><div class="s">(서명)</div></div>
+    <div class="join-grid">
+      <ul class="info">
+        <li><span class="k">일시</span><span class="v">2026년 12월 12일 토요일 오후</span></li>
+        <li><span class="k">장소</span><span class="v">서울 역삼</span></li>
+        <li><span class="k">세션</span><span class="v">AI 시대의 커리어 · AI 시대의 리더십<small>연사 6명, 두 번의 연말정산서 네트워킹</small></span></li>
+        <li><span class="k">현금영수증</span><span class="v">2027년 1월 중 발행 예정<small>신청서에 입력하신 이름과 휴대폰 번호로 참가자 전원에게 발급해드려요</small></span></li>
+        <li><span class="k">문의</span><span class="v"><a href="mailto:hello@allyeon.org">hello@allyeon.org</a></span></li>
+      </ul>
+      <div class="notify">
+        <h3>알리연의 다음 정산도 함께해요</h3>
+        <p>다음 모임과 소모임 소식은 알리연 채널에서 가장 먼저 전해드려요.</p>
+        <div class="btns">
+          <a class="btn btn-ghost" href="https://www.instagram.com/allyeon_community/" target="_blank" rel="noopener">Instagram</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/company/142875242/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <a class="btn btn-primary btn-block" href="sessions.html">세션 요약 보기 <span aria-hidden="true">&rarr;</span></a>
         <div class="stamp square" aria-hidden="true">정산 완료</div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="block" id="timetable">
-  <div class="wrap">
-    <div class="block-head">
-      <p class="block-en">Timetable</p>
-      <h2>12월 12일 토요일 오후</h2>
-    </div>
-    <div class="receipt tt-receipt">
-      <div class="receipt-head">
-        <span class="receipt-title">당일 정산 내역</span>
-        <span class="receipt-meta">Dec. 12, 2026</span>
-      </div>
-      <ol class="timetable">
-        <li><time>13:30</time><span class="what">입장과 체크인<span class="sub">명찰과 빈 연말정산서를 받아요</span></span></li>
-        <li><time>14:00</time><span class="what">오프닝<span class="sub">알리연의 2026년을 돌아봐요</span></span></li>
-        <li><time>14:15</time><span class="what">네트워킹 1. 올해의 정산<span class="sub">테이블별 인사, 정산서 소득과 공제 항목 쓰고 나누기</span></span></li>
-        <li class="main"><time>14:40</time><span class="what">세션 1. AI 시대의 커리어<span class="sub">시니어 연사 3명과 주니어 진행자, Q&amp;A 포함 50분</span></span></li>
-        <li><time>15:30</time><span class="what">쉬는 시간<span class="sub">다과와 자유 대화</span></span></li>
-        <li class="main"><time>15:45</time><span class="what">세션 2. AI 시대의 리더십<span class="sub">시니어 연사 3명과 김지영 진행, Q&amp;A 포함 60분</span></span></li>
-        <li><time>16:45</time><span class="what">네트워킹 2. 연결의 정산<span class="sub">정산서 환급 신청과 기부 항목 나누기, 연사들도 테이블을 돌며 함께해요</span></span></li>
-        <li><time>17:30</time><span class="what">클로징<span class="sub">후원사 소개와 경품, 단체 사진</span></span></li>
-        <li><time>17:45</time><span class="what">행사 종료</span></li>
-      </ol>
-      <div class="tt-total"><span>합계</span><span>오후 한나절, 올해의 정산 완료</span></div>
-    </div>
-    <p class="tt-note">세부 시간은 연사 확정에 따라 조금 달라질 수 있어요.</p>
-    <div class="cta-strip">
-      <p>12월 12일 토요일 오후, 올해의 정산을 함께해요<small>참가비 30,000원 · 12월 7일(월) 자정 신청 마감</small></p>
-      <a class="btn btn-primary" data-link="apply" href="#join">참가 신청</a>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="join">
-  <div class="wrap">
-    <div class="block-head">
-      <p class="block-en">Join</p>
-      <h2>참가 안내</h2>
-    </div>
-    <div class="join-grid">
-      <ul class="info">
-        <li><span class="k">일시</span><span class="v">2026년 12월 12일 토요일 오후<small>13:30 입장, 17:45 종료 예정</small></span></li>
-        <li><span class="k">장소</span><span class="v">서울 역삼 인근<small>정확한 위치는 참석 확정자분들께 개별 안내해요</small></span></li>
-        <li><span class="k">규모</span><span class="v">약 100명</span></li>
-        <li><span class="k">참가비</span><span class="v">30,000원<small>참가자 전원에게 현금영수증을 발급해드려요</small></span></li>
-        <li class="hl"><span class="k">신청 마감</span><span class="v">12월 7일(월) 자정<small>신청서 작성 후 참가비 입금까지 마치면 참가가 확정돼요</small></span></li>
-        <li><span class="k">환불</span><span class="v">12월 4일(금)까지 100% 환불<small>hello@allyeon.org로 메일 주신 건에 한해요. 12월 5일부터는 음식 준비와 굿즈 제작으로 환불이 어려워요</small></span></li>
-      </ul>
-      <div class="notify">
-        <h3>참가 신청은 12월 7일(월) 자정에 마감돼요</h3>
-        <p>신청서를 보내고 참가비를 입금하시면 참석 확정과 정확한 장소를 문자와 메일로 전해드려요.</p>
-        <a class="btn btn-primary" data-link="apply" href="#">참가 신청하기</a>
-        <div class="stamp square" aria-hidden="true" data-dday-stamp>접수 중</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="faq">
-  <div class="wrap">
-    <div class="block-head">
-      <p class="block-en">FAQ</p>
-      <h2>자주 묻는 질문</h2>
-    </div>
-    <div class="faq">
-      <details>
-        <summary>누가 참가하면 좋을까요?</summary>
-        <p>AI, 스타트업, 창업 생태계에서 일하거나 이 분야에 관심 있는 분이라면 누구나 환영해요. 알리연 모임이 처음이어도 괜찮아요.</p>
-      </details>
-      <details>
-        <summary>혼자 가도 괜찮을까요?</summary>
-        <p>물론이에요. 연말정산서 한 장이 대화의 실마리가 되도록 네트워킹을 설계했고, 테이블마다 운영진이 대화를 거들어요.</p>
-      </details>
-      <details>
-        <summary>참가는 어떻게 확정되나요?</summary>
-        <p>신청서를 작성하고 참가비를 입금하시면 참가가 확정돼요. 확정 안내와 정확한 장소는 문자와 메일로 보내드려요. 신청 마감은 12월 7일(월) 자정이에요.</p>
-      </details>
-      <details>
-        <summary>연말정산서는 미리 써 가야 하나요?</summary>
-        <p>아니요. 양식은 현장에서 나눠드리고, 세션 앞뒤로 두 번의 네트워킹 시간에 쓰고 나눠요. 올해를 미리 한 번 떠올려 오시면 더 풍성하게 채울 수 있어요.</p>
-      </details>
-      <details>
-        <summary>환불 규정은 어떻게 되나요?</summary>
-        <p>12월 4일(금)까지 hello@allyeon.org로 메일 주시면 100% 환불해드려요. 12월 5일(토)부터는 음식 준비와 굿즈 제작이 시작되어 환불이 어려워요.</p>
-      </details>
-      <details>
-        <summary>현금영수증을 받을 수 있나요?</summary>
-        <p>네. 신청서에 입력하신 이름과 휴대폰 번호로 참가자 전원에게 발급해드려요. 따로 신청하지 않으셔도 되고, 2027년 1월 중 발행될 예정이에요.</p>
-      </details>
-      <details>
-        <summary>행사 당일 촬영이 있나요?</summary>
-        <p>기록과 후기 콘텐츠를 위해 현장 사진을 촬영해요. 촬영을 원치 않으시는 분들은 참가 신청할 때 체크해주세요.</p>
-      </details>
-    </div>
-  </div>
-</section>
 
 <section class="block block-plum" id="team">
   <div class="wrap">
     <div class="block-head">
       <p class="block-en">Behind the Stage</p>
-      <h2>이 무대를 함께 만들 사람들</h2>
-      <p>알리연말정산은 총괄과 다섯 개 팀, 여섯 명의 TF가 함께 만들어요.</p>
+      <h2>이 무대를 함께 만든 사람들</h2>
+      <p>알리연말정산은 총괄과 다섯 개 팀, 일곱 명의 TF가 함께 만들었어요.</p>
     </div>
 
     <div class="lead-card">
@@ -765,27 +710,27 @@ a{color:inherit}
     <div class="teams">
       <div class="team">
         <h3>연사 커뮤니케이션</h3>
-        <p>두 세션의 연사, 진행자와 일정을 맞추고 사전 미팅을 이끌어요. 행사 당일에는 무대 곁을 지켜요.</p>
+        <p>두 세션의 연사, 진행자와 일정을 맞추고 사전 미팅을 이끌었어요. 행사 당일에는 무대 곁을 지켰어요.</p>
         <div class="members">김태린</div>
       </div>
       <div class="team">
         <h3>후원사 관리</h3>
-        <p>함께할 후원사를 찾고 제안해요. 후원 물품과 리워드가 참가자에게 잘 닿도록 이벤트까지 챙겨요.</p>
+        <p>함께할 후원사를 찾고 제안했어요. 후원 물품과 리워드가 참가자에게 잘 닿도록 이벤트까지 챙겼어요.</p>
         <div class="members">이준혁</div>
       </div>
       <div class="team">
         <h3>콘텐츠 제작</h3>
-        <p>연사 인터뷰를 행사 전 콘텐츠로 풀어내고, 카드뉴스와 SNS 홍보, 당일의 장면과 이야기 기록까지 맡아요.</p>
+        <p>연사 인터뷰를 행사 전 콘텐츠로 풀어내고, 카드뉴스와 SNS 홍보, 당일의 장면과 이야기 기록까지 맡았어요.</p>
         <div class="members">이선영, 이효빈</div>
       </div>
       <div class="team">
         <h3>현장 운영</h3>
-        <p>장소, 큐시트, 동선, 다과와 장비까지. 행사 당일이 매끄럽게 흘러가도록 현장 전체를 설계해요.</p>
+        <p>장소, 큐시트, 동선, 다과와 장비까지. 행사 당일이 매끄럽게 흘러가도록 현장 전체를 설계했어요.</p>
         <div class="members">변승혜</div>
       </div>
       <div class="team">
         <h3>참가자 경험</h3>
-        <p>참가자 안내, 연말정산서와 네트워킹 설계, 명찰과 굿즈, 사후 설문까지. 참가자의 처음과 끝을 함께해요.</p>
+        <p>참가자 안내, 연말정산서와 네트워킹 설계, 명찰과 굿즈, 사후 설문까지. 참가자의 처음과 끝을 함께했어요.</p>
         <div class="members">문혜윤</div>
       </div>
     </div>
@@ -793,27 +738,16 @@ a{color:inherit}
   </div>
 </section>
 
-<section class="block block-fog sponsor-invite" id="sponsor">
-  <div class="wrap invite">
-    <div>
-      <p class="block-en">Sponsor</p>
-      <h2>이 무대를 함께 만들 후원사를 찾고 있어요</h2>
-      <p>현금 후원과 함께 다과, 굿즈, 서비스 이용권 같은 현물 후원도 환영해요. 후원 접수는 12월 7일(월)에 마감돼요.</p>
-    </div>
-    <a class="btn btn-outline" href="sponsor.html">후원사로 함께하기</a>
-  </div>
-</section>
 
 </main>
 
 <footer class="footer">
   <div class="wrap">
-    <div class="footer-closing"><b>See you on stage</b>2026년 알리연 정산은 12월 12일에 마감됩니다<small class="footer-dl">참가 신청 마감 12월 7일(월) 자정</small><div class="footer-cta"><a class="btn btn-primary" data-link="apply" href="#join">참가 신청</a></div></div>
+    <div class="footer-closing"><b>See you next year</b>2026년 알리연 정산을 함께 마쳤어요. 고맙습니다.</div>
     <div class="footer-inner">
       <a class="brand" href="https://allyeon.org/">Allyeon</a>
       <div class="footer-links">
         <a href="https://allyeon.org/">알리연 홈</a>
-        <a href="sponsor.html">후원 안내</a>
         <a href="https://www.linkedin.com/company/142875242" target="_blank" rel="noopener">LinkedIn</a>
         <span>© 2026 Allyeon</span>
       </div>
@@ -821,53 +755,46 @@ a{color:inherit}
   </div>
 </footer>
 
-<a class="btn btn-primary float-cta" data-link="apply" href="#join" aria-hidden="true" tabindex="-1">참가 신청하기<span class="dday" data-dday></span></a>
 
 <script>
-/* 폼 링크가 준비되면 여기만 채우면 페이지 전체 버튼이 연결돼요 */
-const LINKS = {
-  apply: "https://forms.gle/z3A3B9m6SsJRHnJe9"    // 참가 신청 구글폼 (후원 문의 폼은 sponsor.html에 있어요)
-};
-/* 신청 마감 D-day: 한국 시간 기준으로 계산하고, 마감이 지나면 D-day 표시를 숨겨요 */
+/* 포토 앨범: 좌우로 넘기기, 화살표 버튼, 썸네일, 키보드 */
 (function(){
-  const deadline = new Date("2026-12-07T23:59:59+09:00");
-  const now = new Date();
-  const kstDay = function(d){ const k = new Date(d.getTime() + 9 * 3600e3); return Date.UTC(k.getUTCFullYear(), k.getUTCMonth(), k.getUTCDate()); };
-  const days = Math.round((kstDay(deadline) - kstDay(now)) / 864e5);
-  const closed = now > deadline;
-  const label = closed ? "" : (days === 0 ? "D-DAY" : "D-" + days);
-  document.querySelectorAll("[data-dday]").forEach(function(el){ if (label) el.textContent = label; else el.remove(); });
-  const stamp = document.querySelector("[data-dday-stamp]");
-  if (stamp) stamp.textContent = closed ? "접수 마감" : (days === 0 ? "오늘 마감" : "마감 " + label);
-})();
-document.querySelectorAll("[data-link]").forEach(function(a){
-  const url = LINKS[a.dataset.link];
-  if (url) {
-    a.href = url;
-    if (!url.startsWith("mailto:")) { a.target = "_blank"; a.rel = "noopener"; }
-  } else if (a.dataset.fallback) {
-    a.href = a.dataset.fallback;
-  } else {
-    a.setAttribute("aria-disabled", "true");
-    a.removeAttribute("href");
-    const note = document.querySelector('[data-note="' + a.dataset.link + '"]');
-    if (note) note.hidden = false;
+  const track = document.querySelector(".album-track");
+  if (!track) return;
+  const slides = Array.from(track.children);
+  const thumbs = Array.from(document.querySelectorAll(".album-thumb"));
+  const prev = document.querySelector(".album-nav.prev");
+  const next = document.querySelector(".album-nav.next");
+  const cap = document.querySelector(".album-cap");
+  const count = document.querySelector(".album-count b");
+  const strip = document.querySelector(".album-thumbs");
+  let cur = -1;
+  function go(i){ i = Math.max(0, Math.min(slides.length - 1, i)); track.scrollTo({ left: i * track.clientWidth, behavior: "smooth" }); }
+  function sync(){
+    const i = Math.round(track.scrollLeft / track.clientWidth);
+    if (i === cur) return;
+    cur = i;
+    count.textContent = i + 1;
+    cap.textContent = slides[i].dataset.cap;
+    prev.disabled = i === 0;
+    next.disabled = i === slides.length - 1;
+    thumbs.forEach(function(t, k){ t.classList.toggle("on", k === i); t.setAttribute("aria-current", k === i ? "true" : "false"); });
+    const t = thumbs[i];
+    strip.scrollTo({ left: t.offsetLeft - strip.clientWidth / 2 + t.offsetWidth / 2, behavior: "smooth" });
+    const n = slides[i + 1] && slides[i + 1].querySelector("img");
+    if (n) n.loading = "eager";
   }
-});
-/* 모바일 하단 참가 신청 버튼: 다른 참가 신청 버튼이 화면에 없을 때만 보여요 */
-(function(){
-  const fab = document.querySelector(".float-cta");
-  if (!fab || !("IntersectionObserver" in window)) return;
-  const watched = [document.querySelector(".hero-ctas"), document.getElementById("join"), document.querySelector(".footer")].concat(Array.from(document.querySelectorAll(".cta-strip"))).filter(Boolean);
-  const visible = new Set();
-  const io = new IntersectionObserver(function(entries){
-    entries.forEach(function(e){ e.isIntersecting ? visible.add(e.target) : visible.delete(e.target); });
-    const show = visible.size === 0;
-    fab.classList.toggle("show", show);
-    fab.setAttribute("aria-hidden", show ? "false" : "true");
-    fab.tabIndex = show ? 0 : -1;
+  let raf = 0;
+  track.addEventListener("scroll", function(){ cancelAnimationFrame(raf); raf = requestAnimationFrame(sync); }, { passive: true });
+  prev.addEventListener("click", function(){ go(cur - 1); });
+  next.addEventListener("click", function(){ go(cur + 1); });
+  thumbs.forEach(function(t, k){ t.addEventListener("click", function(){ go(k); }); });
+  track.addEventListener("keydown", function(e){
+    if (e.key === "ArrowRight") { e.preventDefault(); go(cur + 1); }
+    if (e.key === "ArrowLeft") { e.preventDefault(); go(cur - 1); }
   });
-  watched.forEach(function(el){ io.observe(el); });
+  window.addEventListener("resize", function(){ track.scrollLeft = cur * track.clientWidth; });
+  sync();
 })();
 const toggle = document.querySelector(".nav-toggle");
 const links = document.getElementById("navLinks");
